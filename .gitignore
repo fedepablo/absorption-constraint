@@ -1,0 +1,36 @@
+# Third-party and downloaded data must never be committed.
+data/
+raw_data/
+downloads/
+*.csv
+*.tsv
+*.parquet
+*.dta
+*.sav
+*.xlsx
+*.xls
+
+# Generated archives and local submission material.
+*.zip
+SSRN_submission.md
+pre_ssrn_render/
+
+# LaTeX build artefacts. The versioned PDF is intentionally retained.
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Operating-system and editor metadata.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
